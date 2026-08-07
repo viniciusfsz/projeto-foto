@@ -74,9 +74,9 @@ Algumas funcionalidades que pretendo adicionar futuramente:
 ## 🖥️ Projeto
 
 
-```text
-🔗 Deploy:https://viniciusfsz.github.io/projeto-foto
-```
+
+https://viniciusfsz.github.io/projeto-foto
+
 
 ## 📂 Repositório
 
