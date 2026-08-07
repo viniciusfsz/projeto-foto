@@ -73,10 +73,9 @@ Algumas funcionalidades que pretendo adicionar futuramente:
 
 ## 🖥️ Projeto
 
-Adicione aqui o link quando publicar:
 
 ```text
-🔗 Deploy:(https://viniciusfsz.github.io/projeto-foto/)
+🔗 Deploy:https://viniciusfsz.github.io/projeto-foto
 ```
 
 ## 📂 Repositório
